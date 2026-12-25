@@ -1,5 +1,7 @@
 # DigitInk · 手写数字识别
 
+[**下载 Windows x64 版 · v1.0.0**](https://github.com/Rain0915/Handwritten-Digit-Recognition/releases/download/v1.0.0/DigitInk-v1.0.0-Windows-x64.zip) · [发布说明](https://github.com/Rain0915/Handwritten-Digit-Recognition/releases/tag/v1.0.0)
+
 离线识别单个 0–9 数字。原项目的五层卷积网络以 ONNX 形式随程序提供，使用 OpenCV DNN 在 CPU 上推理。无需联网或另外安装显卡驱动。
 
 ![手写工作台](preview.png)
