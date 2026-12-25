@@ -1,0 +1,15 @@
+__pycache__/
+*.pth
+*.npz
+*.spec
+build/
+dist/
+data/
+training/data/
+.venv/
+*.db
+*.sqlite*
+/training/images/
+/training/labels/
+/training/dataset*/
+/test/

@@ -1,0 +1,7 @@
+torch>=2.6
+torchvision>=0.21
+numpy
+pillow
+onnx==1.17.0
+matplotlib
+opencv-python-headless
